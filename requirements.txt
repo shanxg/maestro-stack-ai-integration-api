@@ -3,7 +3,7 @@
 
 # sync_backlog.py: reads the security backlog spreadsheet and syncs GitHub issues
 openpyxl==3.1.5
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 requests==2.34.2
 
 # Developer tools
